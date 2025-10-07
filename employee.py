@@ -20,6 +20,24 @@ class Employee:
     def set_name(self, name):
         self._name = name
 
+    def set_monthly_salary(self, salary):
+        if salary >= 0:
+            self._monthly_salary = salary
+        else:
+            print("Salary cannot be negative")
+
+    def set_days_worked(self, days):
+        if 0 <= days <= 31:
+            self._days_worked = days
+        else:
+            print("The number of days worked must be between 0 and 31..")
+
+    def set_bonus_percent(self, percentage):
+        if 0 <= percentage <= 100:
+            self._bonus_percentage = percentage
+        else:
+            print("The bonus percentage must be between 0 and 100.")
+
     def calculate_salary(self):
         actual_salary = (self._monthly_salary / 30) * self._days_worked
         return actual_salary

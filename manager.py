@@ -9,8 +9,12 @@ class Manager(Employee):
     def get_num_subordinates(self):
         return self._num_subordinates
 
-    def set_num_subordinates(self, num_subordinates):
-        return self._num_subordinates
+    def set_num_subordinates(self, num):
+        if num >= 0:
+            self._num_subordinates = num
+        else:
+            print("The number of subordinates cannot be negative")
+
 
     def generate_report(self):
         return f"Manager {self._name} manages {self._num_subordinates} employees."
