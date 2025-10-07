@@ -16,6 +16,6 @@ class Manager(Employee):
         return f"Manager {self._name} manages {self._num_subordinates} employees."
 
     def calculate_bonus(self):
-        base_bonus = super().calculate_bonus()  # Викликаємо метод із класу Employee
+        base_bonus = super().calculate_bonus()
         total_bonus = base_bonus + (self._num_subordinates * Manager.bonus_amount)
         return total_bonus
