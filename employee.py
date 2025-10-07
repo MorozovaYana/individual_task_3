@@ -13,3 +13,5 @@ class Employee:
         salary = self.calculate_salary()
         bonus = (salary / 100) * self.bonus_percentage
         return bonus
+
+    
