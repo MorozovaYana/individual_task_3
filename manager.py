@@ -9,8 +9,13 @@ class Manager(Employee):
     def get_num_subordinates(self):
         return self._num_subordinates
 
-    def num_subordinates(self, num_subordinates):
+    def set_num_subordinates(self, num_subordinates):
         return self._num_subordinates
 
     def generate_report(self):
         return f"Manager {self._name} manages {self._num_subordinates} employees."
+
+    def calculate_bonus(self):
+        base_bonus = super().calculate_bonus()  # Викликаємо метод із класу Employee
+        total_bonus = base_bonus + (self._num_subordinates * Manager.bonus_amount)
+        return total_bonus
