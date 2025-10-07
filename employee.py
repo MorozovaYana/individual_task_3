@@ -5,9 +5,11 @@ class Employee:
         self.days_worked = days_worked
         self.bonus_percentage = bonus_percentage
 
-
-
     def calculate_salary(self):
         actual_salary = (self.monthly_salary / 30) * self.days_worked
         return actual_salary
 
+    def calculate_bonus(self):
+        salary = self.calculate_salary()
+        bonus = (salary / 100) * self.bonus_percentage
+        return bonus
