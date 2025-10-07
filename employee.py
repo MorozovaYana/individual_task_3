@@ -17,7 +17,6 @@ class Employee:
     def get_bonus_percentage(self):
         return self._bonus_percentage
 
-    # --- Сетери ---
     def set_name(self, name):
         self._name = name
 
